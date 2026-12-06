@@ -1,0 +1,4 @@
+// A2 fork reconstruction: placeholder for A2WorldBatchingVertexFactory.ush (A2 plugin shader source is not available).
+// The vertex factory types that point here never compile locally (ShouldCompilePermutation=false);
+// their shaders only come precompiled from cooked shader maps.
+#error "A2 fork reconstruction placeholder: not compilable"
